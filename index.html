@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>POC - TREX AI Copilot</title>
+    <meta charset="UTF-8">
+    <script src="https://cdn.jsdelivr.net/npm/ag-grid-community/dist/ag-grid-community.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1>TREX AI Copilot & Data Grid</h1>
+        <div id="myGrid" class="ag-theme-quartz"></div>
+    </div>
+
+    <div id="chat-container" class="closed"> <div class="chat-header">
+            <div class="chat-header-title">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect x="4" y="12" width="16" height="8" rx="2"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M17 20v-4h-2v4"/><path d="M15 12V8h4v4"/><path d="M9 20v-4H7v4"/></svg>
+                <h3>TREX Copilot</h3>
+            </div>
+            <button id="close-chat-btn" title="Fermer">X</button>
+        </div>
+
+        <div id="chat-messages">
+            <div class="message assistant-message">
+                Hello! Je suis votre Copilote. Cliquez sur une suggestion ou décrivez une mise à jour.
+            </div>
+        </div>
+
+        <div id="suggestion-container">
+            <div class="suggestion-chip">"Augmente de 10% tous les prix de Maersk"</div>
+            <div class="suggestion-chip">"Baisse de 25 USD les départs de Chine"</div>
+            <div class="suggestion-chip">"Ajoute 50 USD aux lignes MAERSK"</div>
+            <div class="suggestion-chip">"Fixe le prix à 1050 EUR pour GEFCO de ITMIL à FRMRS"</div>
+        </div>
+        
+        <div id="chat-input-container">
+            <input type="text" id="chat-input" placeholder="Ou cliquez sur une suggestion...">
+            <button id="send-btn" class="chat-button">Envoyer</button>
+        </div>
+    </div>
+
+    <button id="open-chat-fab" title="Ouvrir le Copilote">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect x="4" y="12" width="16" height="8" rx="2"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M17 20v-4h-2v4"/><path d="M15 12V8h4v4"/><path d="M9 20v-4H7v4"/></svg>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
